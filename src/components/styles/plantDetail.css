@@ -1,0 +1,18 @@
+.btn_container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.delete {
+  background-color: #e31212;
+  color: white;
+}
+
+.edit {
+  background-color: #670be3;
+}
+
+img {
+  width: 100%;
+}

@@ -1,0 +1,24 @@
+.plantList {
+  padding-top: 24px;
+}
+
+.plantList_div {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: center;
+}
+
+.plantCard {
+  max-width: 250px;
+  margin: 12px;
+  padding-top: 12px;
+  border: 2px solid white;
+  border-radius: 10px;
+  box-shadow: 0 1px 6px -2px white;
+  transition: transform 0.3s;
+}
+
+.plantCard:hover {
+  transform: translateY(-5px);
+}
